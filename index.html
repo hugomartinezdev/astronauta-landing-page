@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="menu container">
+        <a href="#" class="Logo">AstroTech</a>
+        <input type="checkbox" id="menu">
+        <label for="menu">
+            <img src="images/menu-btn.png" class="menu-icono" alt="Menú">
+        </label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="header-content container" id="inicio">
+        <div class="content">
+            <h1>Explora el Universo de tus Ideas</h1>
+            <p>Ofrecemos soluciones innovadoras en diseño, desarrollo y creatividad digital.</p>
+            <a href="#services" class="btn-1">Nuestros Servicios</a>
+            <a href="#portfolio" class="btn-1">Ver Portfolio</a>
+        </div>
+        <img src="images/astronauta.png" alt="Astronauta creativo">
+    </div>
+</header>
+  <main class="services container" id="services">
+    <h2>Nuestros Servicios</h2>
+    <div class="service-grid">
+        <div class="service">
+            <img src="images/icon1.svg" alt="Diseño web">
+            <h3>Diseño Web</h3>
+            <p>Creación de páginas web modernas, responsive y orientadas a la experiencia de usuario.</p>
+        </div>
+        <div class="service">
+            <img src="images/icon2.svg" alt="Desarrollo Frontend">
+            <h3>Desarrollo Frontend</h3>
+            <p>Implementamos interfaces interactivas con HTML, CSS y JavaScript, optimizadas para todos los dispositivos.</p>
+        </div>
+        <div class="service">
+            <img src="images/icon3.svg" alt="Desarrollo Backend">
+            <h3>Desarrollo Backend</h3>
+            <p>Construcción de servidores y APIs estables para manejar datos y funcionalidades de manera eficiente.</p>
+        </div>
+        <div class="service">
+            <img src="images/icon4.svg" alt="Consultoría Digital">
+            <h3>Consultoría Digital</h3>
+            <p>Asesoramiento en estrategias digitales, optimización de procesos y soluciones tecnológicas a medida.</p>
+        </div>
+    </div>
+</main>
+    <section class="porfolios container" id="portfolio">
+    <h2>Portfolio</h2>
+    
+    <div class="porfolio">
+        <img src="images/img1.png" alt="Proyecto Landing Page">
+        <div class="porfolio-1">
+            <h3>Landing Page Corporativa</h3>
+            <p>Diseño y desarrollo de una landing page responsiva para una empresa tecnológica, con integración de formularios y animaciones interactivas.</p>
+            <a href="#" class="btn-2">Ver Proyecto</a>
+        </div>
+    </div>
+
+    <div class="porfolio">
+        <div class="porfolio-2">
+            <h3>Tienda Online</h3>
+            <p>Desarrollo de una tienda online con carrito de compras, pasarela de pago segura y sistema de gestión de productos para e-commerce.</p>
+            <a href="#" class="btn-2">Ver Proyecto</a>
+        </div>
+        <img src="images/img2.png" alt="Proyecto E-commerce">
+    </div>
+
+    <div class="porfolio">
+        <img src="images/img3.png" alt="App Web Educativa">
+        <div class="porfolio-1">
+            <h3>Aplicación Web Educativa</h3>
+            <p>Creación de una plataforma educativa interactiva para estudiantes, con cuestionarios, seguimiento de progreso y recursos multimedia.</p>
+            <a href="#" class="btn-2">Ver Proyecto</a>
+        </div>
+    </div>
+
+    <div class="porfolio">
+        <div class="porfolio-2">
+            <h3>Dashboard de Analítica</h3>
+            <p>Implementación de un dashboard de analítica de datos para monitoreo de métricas clave en tiempo real con visualizaciones gráficas.</p>
+            <a href="#" class="btn-2">Ver Proyecto</a>
+        </div>
+        <img src="images/img4.png" alt="Proyecto Dashboard">
+    </div>
+
+</section>
+
+    <footer>
+    <div class="container footer-container">
+        <div class="footer-logo">
+            <h3>MiPortfolio</h3>
+        </div>
+        <div class="footer-contact">
+            <p><strong>Email:</strong> contacto@miperfil.com</p>
+            <p><strong>Teléfono:</strong> +34 600 123 456</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Hugo. Todos los derechos reservados.</p>
+    </div>
+</footer>
+      
+    <button id="backToTop" title="Volver arriba">&#8679;</button>
+
+  
+    <script src="scripts.js"></script>
+    <script>
+        
+        const backToTopButton = document.getElementById("backToTop");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                backToTopButton.style.display = "block";
+            } else {
+                backToTopButton.style.display = "none";
+            }
+        };
+        backToTopButton.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
